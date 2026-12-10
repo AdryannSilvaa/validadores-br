@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <!-- Pacote NuGet -->
+    <PackageId>ValidadoresBR</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Adryan Silva</Authors>
+    <Description>Validação, formatação e geração de documentos brasileiros: CPF, CNPJ (inclusive alfanumérico), chave de acesso de NF-e/CT-e/MDF-e, PIS/PASEP, CEP e placas de veículos (padrão antigo e Mercosul).</Description>
+    <PackageTags>cpf;cnpj;cnpj-alfanumerico;nfe;chave-de-acesso;pis;cep;placa;mercosul;validacao;brasil</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/AdryannSilvaa/validadores-br</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
